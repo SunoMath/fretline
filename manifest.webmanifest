@@ -1,7 +1,7 @@
 {
   "name": "Fretline",
   "short_name": "Fretline",
-  "description": "Guitar and ukulele tuner with live pitch detection and playable reference notes.",
+  "description": "Tune guitar and ukulele, play along, explore chords, practise strumming and train your voice.",
   "id": "./",
   "scope": "./",
   "start_url": "./",

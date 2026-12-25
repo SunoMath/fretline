@@ -1,6 +1,6 @@
 // Keep only Fretline's own public files. Never intercept other GitHub Pages projects.
 const prefix = 'fretline-static-';
-const name = prefix + 'v1';
+const name = prefix + 'v2';
 const root = self.registration.scope;
 const files = ['./', 'manifest.webmanifest', 'apple-touch-icon.png', 'fretline-192.png', 'fretline-512.png']
   .map(file => new URL(file, root).href);
